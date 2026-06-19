@@ -1,0 +1,6 @@
+{
+  "name": "Pixel Physics Sandbox",
+  "description": "An interactive, client-side pixel physics sandbox game featuring real-time simulations of sand, fluids, acids, combustion, gravity controllers, and custom visual layers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
